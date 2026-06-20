@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 1 Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        
+        <section id="home" class="card">
+            <h1>Welcome to My Simple Webpage</h1>
+            <p>This paragraph displays some introductory text. Below is a simple placeholder image representing clean web design principles.</p>
+            <img src="https://picsum.photos/600/300" alt="Placeholder beautiful scenery" class="responsive-img">
+        </section>
+
+        <section id="features" class="card">
+            <h2>Connect With Us</h2>
+            <form class="simple-form" onsubmit="event.preventDefault(); alert('Form submitted successfully!');">
+                <label for="username">Enter your name:</label>
+                <input type="text" id="username" placeholder="Your name..." required>
+                <button type="submit" class="btn-submit">Submit</button>
+            </form>
+        </section>
+
+        <section id="contact" class="card">
+            <h2>JavaScript Interactivity (Task 2)</h2>
+            
+            <div class="interactive-item">
+                <h3>1. Color Changer</h3>
+                <button id="colorBtn" class="action-btn">Click to Change My Color</button>
+            </div>
+            
+            <hr>
+
+            <div class="interactive-item">
+                <h3>2. Time-Based Greeting</h3>
+                <button id="greetBtn" class="action-btn">Get Greeting</button>
+            </div>
+
+            <hr>
+
+            <div class="interactive-item">
+                <h3>3. Basic Calculator (Addition)</h3>
+                <div class="calculator">
+                    <input type="number" id="num1" placeholder="First number">
+                    <span class="operator">+</span>
+                    <input type="number" id="num2" placeholder="Second number">
+                    <button id="calcBtn" class="action-btn">=</button>
+                    <div id="calcResult" class="result-display">Result will appear here</div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
